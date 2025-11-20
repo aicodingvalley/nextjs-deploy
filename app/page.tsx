@@ -33,7 +33,9 @@ export default function Home() {
       {/* Header */}
       <header className='bg-white border-b'>
         <div className='max-w-4xl mx-auto px-6 py-8'>
-          <h1 className='text-3xl font-bold text-gray-900 mb-2'>개발 블로그</h1>
+          <h1 className='text-3xl font-bold text-gray-900 mb-2'>
+            Next.js를 활용한 개발 블로그
+          </h1>
           <p className='text-gray-600'>Next.js와 함께하는 웹 개발 여정</p>
         </div>
       </header>
